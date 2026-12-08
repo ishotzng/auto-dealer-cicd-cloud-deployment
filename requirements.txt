@@ -37,7 +37,7 @@ python-dotenv==1.2.4
     # via uvicorn
 pyyaml==6.0.3
     # via uvicorn
-sqlalchemy==2.1.9
+sqlalchemy==2.1.10
     # via -r requirements.in
 starlette==1.10.0
     # via fastapi
